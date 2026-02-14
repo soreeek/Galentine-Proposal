@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Quicksand', sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #fce7f3, #e0f2fe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Animated pastel blobs */
+
+.bg-blobs::before,
+.bg-blobs::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: rgba(251, 113, 133, 0.25);
+  border-radius: 50%;
+  animation: float 8s infinite alternate ease-in-out;
+}
+
+.bg-blobs::after {
+  right: 5%;
+  top: 10%;
+  background: rgba(125, 211, 252, 0.25);
+  animation-delay: 2s;
+}
+
+.bg-blobs::before {
+  left: 5%;
+  bottom: 10%;
+}
+
+@keyframes float {
+  from { transform: translateY(0px); }
+  to { transform: translateY(-40px); }
+}
+
+/* Screens */
+
+.screen {
+  display: none;
+  background: white;
+  padding: 50px;
+  border-radius: 30px;
+  text-align: center;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+  animation: fade 0.6s ease;
+}
+
+.screen.active {
+  display: block;
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+}
+
+button {
+  margin-top: 30px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 999px;
+  font-size: 15px;
+  cursor: pointer;
+  background: #fb7185;
+  color: white;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+#noBtn {
+  background: #c7d2fe;
+  color: #1e293b;
+  transition: transform 0.3s ease;
+}
+
+.drawing {
+  width: 100%;
+  max-height: 350px;
+  object-fit: contain;
+  margin-top: 20px;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+/* Heart spray animation */
+
+.heart {
+  position: fixed;
+  font-size: 20px;
+  animation: fly 1.5s ease-out forwards;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+@keyframes fly {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--x), var(--y)) scale(1.8);
+    opacity: 0;
+  }
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>HEY SUSHII 💗</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="bg-blobs"></div>
+
+  <!-- Screen 1 -->
+  <div class="screen active">
+    <h1>HEY SUSHII 💗</h1>
+    <p>I made this for uu</p>
+    <button onclick="nextScreen()">next →</button>
+  </div>
+
+  <!-- Screen 2 -->
+  <div class="screen">
+    <p>first of all dont feel cringed out T^T</p>
+    <button onclick="nextScreen()">next</button>
+  </div>
+
+  <!-- Screen 3 -->
+  <div class="screen">
+    <p>so this is me. wanting to ask you out, hehe</p>
+    <button onclick="nextScreen()">next</button>
+  </div>
+
+  <!-- Screen 4 -->
+  <div class="screen">
+    <p>
+      forever is a myth..but guess what?<br><br>
+      i love you since forever.<br>
+      (its been 10 years and counting)<br><br>
+      and trust mee you are my home &lt;3
+    </p>
+    <button onclick="nextScreen()">next</button>
+  </div>
+
+  <!-- Drawing Section -->
+  <div class="screen">
+    <h2>i made this for uu </h2>
+    <img src="Image/Drawing.jpeg" class="drawing">
+    <button onclick="nextScreen()">next</button>
+  </div>
+
+  <!-- Proposal Section -->
+  <div class="screen proposal">
+    <h1 id="question">will you be my galentine? </h1>
+
+    <div class="buttons">
+      <button onclick="yes()">yes 💗</button>
+      <button id="noBtn">no</button>
+    </div>
+  </div>
+
+  <!-- Final Screen -->
+  <div class="screen">
+    <h1>YAYAYAYYAYAYYY </h1>
+    <p>happy galentine’s day
+      MWAHH:3
+    </p>
+  </div>
+
+<audio id="yesSound" src="Image/yes.mp3"></audio>
+
+
+<script src="script.js"></script>
+</body>
+</html>
